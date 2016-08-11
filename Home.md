@@ -1,0 +1,44 @@
+# STG Quadcopter Build
+
+Here you will find all the relevant information and build documentation to get you copter flying.
+
+## Build Agenda
+
+(preliminary, subject to change)
+
+1. Intro/Parts distribute
+2. Printing/Frame construction (2 weeks?)
+3. Electronics
+  - Motors-ESCs
+  - PDB
+  - FC-Receiver
+4. FC Setup
+  - Motors directions/ESC calib
+  - RC Channels
+  - Flight modes
+5. Tuning
+  - Tethered PIDs
+6. Flight testing
+7. Repairs..
+8. Advanced:
+  - Cleanflight install
+
+## Resources
+
+### Chassis/Frame
+
+Reminder: everyone needs to supply/build their own frame/chassis.
+Hobbyking has frames to buy. Unfortunately they don't have my $10 frame anymore. Next cheapest is $15. Their Global warehouse may have more options. If a few people want to buy something, we could bundle the order to save on shipping
+
+Some 3D printed ideas. If you want to get something printed, let us know and we can help organise things.
+
++ http://www.thingiverse.com/thing:251002 
++ http://www.thingiverse.com/thing:304237 
++ http://www.thingiverse.com/thing:629338 
++ http://www.thingiverse.com/thing:1163884 
+
+### Electronics
+
+
+
+### Flight Controllers/Tuning
