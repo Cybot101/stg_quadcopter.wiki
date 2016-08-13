@@ -2,6 +2,10 @@
 
 Here you will find all the relevant information and build documentation to get you copter flying.
 
+**Introductory Documentation**  
+https://drive.google.com/file/d/0B9HIVcTF1CebQmg3empqd1pyRzg/view?usp=sharing
+
+
 ## Build Agenda
 
 (preliminary, subject to change)
@@ -25,7 +29,7 @@ Here you will find all the relevant information and build documentation to get y
 
 ## Resources
 
-RC Model Reviews
+*RC Model Reviews* simple quad tutorial  
 https://www.youtube.com/playlist?list=PLgHGpiWXS2eSYeceg736QSESW9mijzuhf
 
 ### Chassis/Frame
@@ -35,10 +39,10 @@ Hobbyking has frames to buy. Unfortunately they don't have my $10 frame anymore.
 
 Some 3D printed ideas. If you want to get something printed, let us know and we can help organise things.
 
-+ http://www.thingiverse.com/thing:251002 
-+ http://www.thingiverse.com/thing:304237 
-+ http://www.thingiverse.com/thing:629338 
-+ http://www.thingiverse.com/thing:1163884 
++ http://www.thingiverse.com/thing:251002  
++ http://www.thingiverse.com/thing:304237  
++ http://www.thingiverse.com/thing:629338  
++ http://www.thingiverse.com/thing:1163884  
 
 ### Electronics
 
