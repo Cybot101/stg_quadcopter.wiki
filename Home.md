@@ -25,6 +25,9 @@ Here you will find all the relevant information and build documentation to get y
 
 ## Resources
 
+RC Model Reviews
+https://www.youtube.com/playlist?list=PLgHGpiWXS2eSYeceg736QSESW9mijzuhf
+
 ### Chassis/Frame
 
 Reminder: everyone needs to supply/build their own frame/chassis.
