@@ -11,7 +11,7 @@ https://drive.google.com/file/d/0B9HIVcTF1CebQmg3empqd1pyRzg/view?usp=sharing
 (preliminary, subject to change)
 
 1. Intro/Parts distribute
-2. Printing/Frame construction (2 weeks?)
+2. [Frame/Chassis Design](https://github.com/Cybot101/stg_quadcopter/wiki/Frame-Chassis-Design) (2 weeks?)
 3. Electronics
   - Motors-ESCs
   - PDB
