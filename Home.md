@@ -32,6 +32,11 @@ https://drive.google.com/file/d/0B9HIVcTF1CebQmg3empqd1pyRzg/view?usp=sharing
 *RC Model Reviews* simple quad tutorial  
 https://www.youtube.com/playlist?list=PLgHGpiWXS2eSYeceg736QSESW9mijzuhf
 
+*Rotorbuilds*  
+Good resource for designs and parts  
+http://rotorbuilds.com/
+
+
 ### Chassis/Frame
 
 Reminder: everyone needs to supply/build their own frame/chassis.
