@@ -12,7 +12,7 @@ https://drive.google.com/file/d/0B9HIVcTF1CebQmg3empqd1pyRzg/view?usp=sharing
 
 1. Intro/Parts distribute
 2. [Frame/Chassis Design](https://github.com/Cybot101/stg_quadcopter/wiki/Frame-Chassis-Design) (2 weeks?)
-3. [Popwer & Electronics](https://github.com/Cybot101/stg_quadcopter/wiki/Power-and-Electronics)
+3. [Power & Electronics](https://github.com/Cybot101/stg_quadcopter/wiki/Power-and-Electronics)
   - Motors-ESCs
   - PDB
   - FC-Receiver
