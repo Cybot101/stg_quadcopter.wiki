@@ -28,6 +28,7 @@ http://www.thingiverse.com/thing:629338
 Firefly - looks pretty cool!  
 http://firefly1504.com/index.html  
 http://www.thingiverse.com/thing:1163884  
+[**Modified Designs for Kit**](https://github.com/Cybot101/stg_quadcopter/tree/master/firefly_modified)
 
 
 ## Lasercut (ply, acrylic, etc.)
