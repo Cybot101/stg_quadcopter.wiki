@@ -36,6 +36,8 @@ https://www.youtube.com/playlist?list=PLgHGpiWXS2eSYeceg736QSESW9mijzuhf
 Good resource for designs and parts  
 http://rotorbuilds.com/
 
+Radio Setup
+http://diydrones.com/profiles/blogs/flysky-fs-i6-flight-modes
 
 ### Chassis/Frame
 
