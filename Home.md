@@ -56,3 +56,9 @@ Some 3D printed ideas. If you want to get something printed, let us know and we 
 
 
 ### Flight Controllers/Tuning
+
+
+## Advanced
+
+Betaflight  
+https://www.youtube.com/watch?v=rQEMcs1BqAo
